@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: loving-krishna-703ac4b6b3-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: loving-krishna-703ac4b6b3
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
